@@ -230,6 +230,8 @@ by Xavier Decuyper, July 2017
 
 [**Build your own Blockchain in Javascript/Visualization of Blockchains**](https://github.com/nambrot/blockchain-in-js) by Nam Chu Hoai,  January 2018
 
+[Blockstream Bitcoin Explorer MCP](https://github.com/theluckystrike/blockstream-bitcoin-explorer-mcp) - Zero-key JavaScript MCP server for inspecting live Bitcoin blocks, transactions, and UTXOs via Blockstream Esplora.
+
 
 ### TypeScript
 
